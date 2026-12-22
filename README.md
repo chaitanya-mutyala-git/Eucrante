@@ -4,7 +4,7 @@
 
 Eucrante is a native macOS app for saving media locally, preparing Apple-compatible audio and video, and importing audio into Music. Paste a link, choose an output, and save it to your Mac.
 
-[Build](#build) · [Features](#current-product) · [How it works](#how-it-works) · [Website](https://chai-in.github.io/Eucrante/) · [Contribute](CONTRIBUTING.md)
+[Build](#build) · [Features](#current-product) · [How it works](#how-it-works) · [Website](https://chaitanya-mutyala-git.github.io/Eucrante/) · [Contribute](CONTRIBUTING.md)
 
 > **In development — build from source.** There are no tagged releases or public binary downloads yet. Requires **macOS 14+**, **full Xcode**, and the **Swift 6 toolchain**.
 
@@ -27,7 +27,7 @@ Eucrante does not bypass DRM or access controls. Save only media you own or are 
 On a Mac with the requirements above:
 
 ```sh
-git clone https://github.com/chai-in/Eucrante.git
+git clone https://github.com/chaitanya-mutyala-git/Eucrante.git
 cd Eucrante
 make app
 ```
@@ -38,7 +38,7 @@ The first build downloads checksum-pinned helpers and builds the minimal FFmpeg 
 
 ## Install
 
-**Source builds are the current starting point.** [GitHub Releases](https://github.com/chai-in/Eucrante/releases) will carry public previews when they are available.
+**Source builds are the current starting point.** [GitHub Releases](https://github.com/chaitanya-mutyala-git/Eucrante/releases) will carry public previews when they are available.
 
 The public-preview packaging path produces ad-hoc-signed, **unnotarized** DMGs, explicitly named `*-unnotarized.dmg`, with matching checksum and provenance files. These are distinct from the Developer ID-signed and notarized stable-release path.
 
@@ -55,7 +55,7 @@ Processing and job history stay on the Mac. There is no Eucrante account or host
 
 ### Why the local design?
 
-Eucrante began with a native Mac interface and a hosted backend. It was rebuilt around a single local runtime so the everyday workflow would not depend on setting up infrastructure or another computer. The [architecture decisions](Docs/DECISIONS.md) explain the current design; the [commit history](https://github.com/chai-in/Eucrante/commits/main/) records its evolution.
+Eucrante began with a native Mac interface and a hosted backend. It was rebuilt around a single local runtime so the everyday workflow would not depend on setting up infrastructure or another computer. The [architecture decisions](Docs/DECISIONS.md) explain the current design; the [commit history](https://github.com/chaitanya-mutyala-git/Eucrante/commits/main/) records its evolution.
 
 ## Development
 
